@@ -1,0 +1,10 @@
+spec_version: "0.1.0"
+name: quantumpilot
+version: "1.0.0"
+description: "A deterministic quantum circuit metadata validation and experiment planning agent."
+tools:
+  - validate-circuit-spec
+  - estimate-circuit-resources
+  - build-experiment-plan
+skills:
+  - responsible-quantum-experiment-planning

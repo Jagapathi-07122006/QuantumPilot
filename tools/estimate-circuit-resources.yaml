@@ -1,0 +1,13 @@
+name: estimate-circuit-resources
+description: Count gate records and compute a simple metadata depth proxy.
+inputs:
+  spec:
+    type: object
+    required: true
+outputs:
+  valid:
+    type: boolean
+  gate_count:
+    type: integer
+  depth_proxy:
+    type: integer

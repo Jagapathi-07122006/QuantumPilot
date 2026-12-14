@@ -1,0 +1,11 @@
+name: build-experiment-plan
+description: Create a transparent experiment plan from valid circuit metadata.
+inputs:
+  spec:
+    type: object
+    required: true
+outputs:
+  valid:
+    type: boolean
+  plan:
+    type: object

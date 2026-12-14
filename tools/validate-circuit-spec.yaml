@@ -1,0 +1,9 @@
+name: validate-circuit-spec
+description: Validate a user-supplied circuit metadata specification.
+inputs:
+  spec:
+    type: object
+    required: true
+outputs:
+  errors:
+    type: array
